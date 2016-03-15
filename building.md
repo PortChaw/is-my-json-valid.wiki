@@ -15,6 +15,8 @@ angular.module("is-my-json-valid", [])
 .service("jsonValidationService",
 function()
   var serviceObj = {};
+ {
+
 ```
 __middle__:
 Copied in source from  https://wzrd.in/standalone/is-my-json-valid@latest verbatim and replaced all instances of `window` with `serviceObj`. This will then use the local service singleton object rather than the global `window` object, which we then return, so that caller can say `jsonValidationService.isMyJsonValid(foo, bar)`.
