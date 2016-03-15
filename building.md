@@ -13,9 +13,7 @@ __header__:
 
 angular.module("is-my-json-valid", [])
 .service("jsonValidationService",
-["$log",
-function($log)
-{
+function()
   var serviceObj = {};
 ```
 __middle__:
@@ -24,7 +22,6 @@ Copied in source from  https://wzrd.in/standalone/is-my-json-valid@latest verbat
 __footer__:
 ```
   return serviceObj;
-}
-]);
+});
 })();
 ```
