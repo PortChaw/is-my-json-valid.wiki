@@ -14,8 +14,8 @@ __header__:
 angular.module("is-my-json-valid", [])
 .service("jsonValidationService",
 function()
+{
   var serviceObj = {};
- {
 
 ```
 __middle__:
